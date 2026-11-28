@@ -1,15 +1,3 @@
-<picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/theshivrajgurjar/theshivrajgurjar/main/art/portrait-mobile.jpg">
-  <img src="https://raw.githubusercontent.com/theshivrajgurjar/theshivrajgurjar/main/art/portrait.jpg" width="100%" alt="Shivraj Gurjar · India · IST (UTC+05:30) · AI and technology. A gold-and-charcoal portrait woven with orbital lines and circuitry.">
-</picture>
-
-I like giving small models problems I can check by hand. With **Oasis**, I can read the expression behind an answer. With **Arjuna**, I can change the rule behind a sequence and see what the network learns.
-
-[theshivrajgurjar@gmail.com](mailto:theshivrajgurjar@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/theshivrajgurjar/) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/shivrajgurjar)
-
-<details>
-<summary><strong>Open my terminal portrait</strong></summary>
-
 <p>
   <a href="https://raw.githubusercontent.com/theshivrajgurjar/theshivrajgurjar/main/art/terminal-avatar.jpg">
     <picture>
@@ -19,9 +7,9 @@ I like giving small models problems I can check by hand. With **Oasis**, I can r
   </a>
 </p>
 
-[Full-size terminal portrait](https://raw.githubusercontent.com/theshivrajgurjar/theshivrajgurjar/main/art/terminal-avatar.jpg) &nbsp;·&nbsp; [Terminal rendering of the banner](https://raw.githubusercontent.com/theshivrajgurjar/theshivrajgurjar/main/art/terminal-banner.jpg)
+I like giving small models problems I can check by hand. With **Oasis**, I can read the expression behind an answer. With **Arjuna**, I can change the rule behind a sequence and see what the network learns.
 
-</details>
+[theshivrajgurjar@gmail.com](mailto:theshivrajgurjar@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/theshivrajgurjar/) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/shivrajgurjar)
 
 ## Selected experiments
 
