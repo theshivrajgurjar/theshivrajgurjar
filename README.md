@@ -2,12 +2,12 @@
   <a href="https://raw.githubusercontent.com/theshivrajgurjar/theshivrajgurjar/main/art/terminal-avatar.jpg">
     <picture>
       <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/theshivrajgurjar/theshivrajgurjar/main/art/terminal-avatar.jpg">
-      <img src="https://raw.githubusercontent.com/theshivrajgurjar/theshivrajgurjar/main/art/terminal-desktop.jpg" width="100%" alt="Shivraj Gurjar’s GitHub avatar rendered in colored terminal characters. The downturned face, illuminated brain, city, and orbital lines follow the original photograph.">
+      <img src="https://raw.githubusercontent.com/theshivrajgurjar/theshivrajgurjar/main/art/terminal-desktop.jpg?v=2" width="100%" alt="Shivraj Gurjar’s GitHub avatar rendered in colored terminal characters. The downturned face, illuminated brain, city, and orbital lines follow the original photograph.">
     </picture>
   </a>
 </p>
 
-I like giving small models problems I can check by hand. With **Oasis**, I can read the expression behind an answer. With **Arjuna**, I can change the rule behind a sequence and see what the network learns.
+“That’s just how it works” has cost me a suspicious number of weekends. I take things apart, question the assumptions, and build prototypes to see what else is possible.
 
 [theshivrajgurjar@gmail.com](mailto:theshivrajgurjar@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/theshivrajgurjar/) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/shivrajgurjar)
 
