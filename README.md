@@ -10,35 +10,16 @@ I like giving small models problems I can check by hand. With **Oasis**, I can r
 <details>
 <summary><strong>Open my terminal portrait</strong></summary>
 
-```text
-                   ..::==:==++=:..
-                  ..::....::++++=:...
-                 .           ==++==::::             shivraj@india  ~  $ whoami
-               ...       .   .:::=++::...
-              ......            ..:=+=:::.          name       Shivraj Gurjar
-                      ...       ....:+==:...
-        ...  .      ...          ..::=+=:...        base       India
-       ==::..    ....               .:==::...       timezone   IST  /  UTC+05:30
-      :=::..                        .:==::...
-     :.....               .:.       :+=:....        interests  AI and technology
-     ... .             ..::=:       .+=......
-     ......           .::=++=.     .:::......       tools      Python, PyTorch, Gradio
-     :::=::..        ..:::===.    .:::::......
-     +++=:...              .:=:. .:++=:::......     projects   Oasis  /  Arjuna
-     +**...         ::    .:+##+::====::::.....
-     :=+=:.         :+==::=+*@#===:::::::::::..     email      theshivrajgurjar@gmail.com
-     =++:=:.       .=**+=+++#@*===::::=::::...      linkedin   theshivrajgurjar
-     **=.....       .==+=++*##=====:::==::...       hub        huggingface.co/shivrajgurjar
-      : ......        :=++**#*+++====:::......
-                    .....+**#*+*+==+==::.
-                     .::=+*#@##*****+=::
-                   ..:====.:*@@@#***+++=
-                   ..:::=.   :+#*=:=+=+
-                     .:==      .=+=:::
-                   ...:=.        .===:
-                    ...:           .:
-                      ..
-```
+<p>
+  <a href="https://raw.githubusercontent.com/theshivrajgurjar/theshivrajgurjar/main/art/terminal-avatar.jpg">
+    <picture>
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/theshivrajgurjar/theshivrajgurjar/main/art/terminal-avatar.jpg">
+      <img src="https://raw.githubusercontent.com/theshivrajgurjar/theshivrajgurjar/main/art/terminal-desktop.jpg" width="100%" alt="Shivraj Gurjar’s GitHub avatar rendered in colored terminal characters. The downturned face, illuminated brain, city, and orbital lines follow the original photograph.">
+    </picture>
+  </a>
+</p>
+
+[Full-size terminal portrait](https://raw.githubusercontent.com/theshivrajgurjar/theshivrajgurjar/main/art/terminal-avatar.jpg) &nbsp;·&nbsp; [Terminal rendering of the banner](https://raw.githubusercontent.com/theshivrajgurjar/theshivrajgurjar/main/art/terminal-banner.jpg)
 
 </details>
 
